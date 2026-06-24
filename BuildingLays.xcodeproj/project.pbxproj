@@ -7,18 +7,46 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3A3827112FE6D74500AB274E /* BuildingLaysApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3827102FE6D74500AB274E /* BuildingLaysApp.swift */; };
-		3A3827132FE6D74500AB274E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3827122FE6D74500AB274E /* ContentView.swift */; };
 		3A3827152FE6D74700AB274E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A3827142FE6D74700AB274E /* Assets.xcassets */; };
 		3A3827182FE6D74700AB274E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A3827172FE6D74700AB274E /* Preview Assets.xcassets */; };
+		BB00000000000000000001 /* BuildingLaysApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000001 /* BuildingLaysApp.swift */; };
+		BB00000000000000000002 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000002 /* DesignSystem.swift */; };
+		BB00000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000003 /* Models.swift */; };
+		BB00000000000000000004 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000004 /* AppViewModel.swift */; };
+		BB00000000000000000005 /* Managers.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000005 /* Managers.swift */; };
+		BB00000000000000000006 /* PavingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000006 /* PavingEngine.swift */; };
+		BB00000000000000000007 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000007 /* LaunchView.swift */; };
+		BB00000000000000000008 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000008 /* OnboardingView.swift */; };
+		BB00000000000000000009 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000009 /* RootView.swift */; };
+		BB0000000000000000000A /* ScreenKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000A /* ScreenKit.swift */; };
+		BB0000000000000000000B /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000B /* SharedViews.swift */; };
+		BB0000000000000000000C /* Bridges.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000C /* Bridges.swift */; };
+		BB0000000000000000000D /* AreasViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000D /* AreasViews.swift */; };
+		BB0000000000000000000E /* BuildScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000E /* BuildScreens.swift */; };
+		BB0000000000000000000F /* ReportsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000F /* ReportsViews.swift */; };
+		BB00000000000000000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF00000000000000000010 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		3A38270D2FE6D74500AB274E /* BuildingLays.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BuildingLays.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A3827102FE6D74500AB274E /* BuildingLaysApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildingLaysApp.swift; sourceTree = "<group>"; };
-		3A3827122FE6D74500AB274E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3A3827142FE6D74700AB274E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3A3827172FE6D74700AB274E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FF00000000000000000001 /* BuildingLaysApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildingLaysApp.swift; sourceTree = "<group>"; };
+		FF00000000000000000002 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		FF00000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FF00000000000000000004 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		FF00000000000000000005 /* Managers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers.swift; sourceTree = "<group>"; };
+		FF00000000000000000006 /* PavingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PavingEngine.swift; sourceTree = "<group>"; };
+		FF00000000000000000007 /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchView.swift; sourceTree = "<group>"; };
+		FF00000000000000000008 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		FF00000000000000000009 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000A /* ScreenKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenKit.swift; sourceTree = "<group>"; };
+		FF0000000000000000000B /* SharedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedViews.swift; sourceTree = "<group>"; };
+		FF0000000000000000000C /* Bridges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridges.swift; sourceTree = "<group>"; };
+		FF0000000000000000000D /* AreasViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AreasViews.swift; sourceTree = "<group>"; };
+		FF0000000000000000000E /* BuildScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildScreens.swift; sourceTree = "<group>"; };
+		FF0000000000000000000F /* ReportsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsViews.swift; sourceTree = "<group>"; };
+		FF00000000000000000010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +79,22 @@
 		3A38270F2FE6D74500AB274E /* BuildingLays */ = {
 			isa = PBXGroup;
 			children = (
-				3A3827102FE6D74500AB274E /* BuildingLaysApp.swift */,
-				3A3827122FE6D74500AB274E /* ContentView.swift */,
+				FF00000000000000000001 /* BuildingLaysApp.swift */,
+				FF00000000000000000009 /* RootView.swift */,
+				FF00000000000000000007 /* LaunchView.swift */,
+				FF00000000000000000008 /* OnboardingView.swift */,
+				FF00000000000000000002 /* DesignSystem.swift */,
+				FF0000000000000000000A /* ScreenKit.swift */,
+				FF0000000000000000000B /* SharedViews.swift */,
+				FF0000000000000000000C /* Bridges.swift */,
+				FF00000000000000000003 /* Models.swift */,
+				FF00000000000000000004 /* AppViewModel.swift */,
+				FF00000000000000000005 /* Managers.swift */,
+				FF00000000000000000006 /* PavingEngine.swift */,
+				FF0000000000000000000D /* AreasViews.swift */,
+				FF0000000000000000000E /* BuildScreens.swift */,
+				FF0000000000000000000F /* ReportsViews.swift */,
+				FF00000000000000000010 /* SettingsView.swift */,
 				3A3827142FE6D74700AB274E /* Assets.xcassets */,
 				3A3827162FE6D74700AB274E /* Preview Content */,
 			);
@@ -137,8 +179,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A3827132FE6D74500AB274E /* ContentView.swift in Sources */,
-				3A3827112FE6D74500AB274E /* BuildingLaysApp.swift in Sources */,
+				BB00000000000000000002 /* DesignSystem.swift in Sources */,
+				BB00000000000000000003 /* Models.swift in Sources */,
+				BB00000000000000000004 /* AppViewModel.swift in Sources */,
+				BB00000000000000000005 /* Managers.swift in Sources */,
+				BB00000000000000000006 /* PavingEngine.swift in Sources */,
+				BB00000000000000000001 /* BuildingLaysApp.swift in Sources */,
+				BB00000000000000000009 /* RootView.swift in Sources */,
+				BB00000000000000000007 /* LaunchView.swift in Sources */,
+				BB00000000000000000008 /* OnboardingView.swift in Sources */,
+				BB0000000000000000000A /* ScreenKit.swift in Sources */,
+				BB0000000000000000000B /* SharedViews.swift in Sources */,
+				BB0000000000000000000C /* Bridges.swift in Sources */,
+				BB0000000000000000000D /* AreasViews.swift in Sources */,
+				BB0000000000000000000E /* BuildScreens.swift in Sources */,
+				BB0000000000000000000F /* ReportsViews.swift in Sources */,
+				BB00000000000000000010 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -195,7 +251,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -249,7 +305,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -267,8 +323,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BuildingLays/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Building Lays uses the camera to photograph the site and document paving defects.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Building Lays attaches photos from your library to area records and markups.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -295,8 +354,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BuildingLays/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Building Lays uses the camera to photograph the site and document paving defects.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Building Lays attaches photos from your library to area records and markups.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
